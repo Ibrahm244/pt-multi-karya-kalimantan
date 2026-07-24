@@ -21,7 +21,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://mkk-website.vercel.app"),
+  metadataBase: new URL("https://pt-multi-karya-kalimantan.vercel.app"),
   title: "PT Multi Karya Kalimantan — Kontraktor, Fabrikasi & Supplier",
   description:
     "PT Multi Karya Kalimantan menyediakan layanan konstruksi, fabrikasi, dan pengadaan material terpadu di seluruh Indonesia — infrastruktur, industri, dan proyek komersial.",
