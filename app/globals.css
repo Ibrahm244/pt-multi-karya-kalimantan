@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #0a1628;
+  --color-navy-mid: #0f2a4a;
+  --color-navy-panel: #122d4f;
+  --color-blueprint-line: #2f5c8a;
+  --color-steel-gray: #5b6b7d;
+  --color-steel-light: #9aa8b8;
+  --color-safety-orange: #e8702a;
+  --color-safety-orange-dim: #c25a1e;
+  --color-caution-yellow: #f5b942;
+  --color-paper: #eef1f5;
+  --color-paper-dim: #dde3ea;
+  --color-ink: #0f1c2b;
+
+  --font-display: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-plex-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-navy-deep);
+  color: var(--color-paper);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--color-safety-orange);
+  color: var(--color-navy-deep);
+}
+
+/* Blueprint grid background, drifting slowly */
+.blueprint-grid {
+  background-image:
+    linear-gradient(var(--color-blueprint-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-blueprint-line) 1px, transparent 1px);
+  background-size: 44px 44px;
+  opacity: 0.16;
+}
+
+.blueprint-grid-fine {
+  background-image:
+    linear-gradient(var(--color-blueprint-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-blueprint-line) 1px, transparent 1px);
+  background-size: 11px 11px;
+  opacity: 0.08;
+}
+
+@keyframes drift {
+  0% { background-position: 0 0, 0 0; }
+  100% { background-position: 88px 44px, 88px 44px; }
+}
+
+.animate-drift {
+  animation: drift 26s linear infinite;
+}
+
+@keyframes drift-fine {
+  0% { background-position: 0 0, 0 0; }
+  100% { background-position: -44px 22px, -44px 22px; }
+}
+
+.animate-drift-fine {
+  animation: drift-fine 40s linear infinite;
+}
+
+@keyframes dash {
+  to { stroke-dashoffset: -200; }
+}
+
+.animate-dash {
+  stroke-dasharray: 6 6;
+  animation: dash 12s linear infinite;
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.8; }
+}
+
+.animate-pulse-soft {
+  animation: pulse-soft 3.5s ease-in-out infinite;
+}
+
+.title-block {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  letter-spacing: 0.06em;
+}
+
+.sheet-label {
+  font-family: var(--font-mono), ui-monospace, monospace;
+  letter-spacing: 0.18em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-drift,
+  .animate-drift-fine,
+  .animate-dash,
+  .animate-pulse-soft {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
