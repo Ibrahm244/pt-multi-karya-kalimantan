@@ -1,6 +1,6 @@
 # Progress — Website PT Multi Karya Kalimantan
 
-## Status Terakhir: 20 Juli 2026 (Malam)
+## Status Terakhir: 24 Juli 2026
 
 ### Sudah Selesai
 
@@ -26,6 +26,8 @@
 - [x] SEO tambahan — metadataBase, Twitter cards, canonical URL, robots.txt, sitemap (20 Juli malam)
 - [x] Package name — `mjb-website` → `mkk-website` (20 Juli malam)
 - [x] Custom 404 page — tema blueprint/construction (24 Juli)
+- [x] Deploy ke Vercel — https://pt-multi-karya-kalimantan.vercel.app (24 Juli)
+- [x] Git repo — https://github.com/Ibrahm244/pt-multi-karya-kalimantan (24 Juli)
 
 ### Belum Selesai
 
@@ -139,9 +141,8 @@
 
 ### Catatan
 
-- `next.config.ts` masih kosong — perlu konfigurasi untuk deployment
-- `docs/contoh-perusahaan.pdf` ada referensi desain (16 halaman)
+- Domain placeholder sudah diganti dengan URL Vercel deployment
+- `docs/contoh-perusahaan.pdf` sudah dihapus (tidak diperlukan)
 - Tidak ada testing framework atau CI/CD
 - Footer copyright masih "IBR DEV" (developer branding)
-- `package.json` name masih `mjb-website` (should be `mkk-website`)
 
